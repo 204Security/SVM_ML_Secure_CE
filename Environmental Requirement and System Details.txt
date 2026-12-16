@@ -1,0 +1,6 @@
+1. The proposed SVM-Classifier based ML model is implemented on a system configured with Intel(R) Core(TM) 5 120U 1.40 GHz CPU with 24 GB RAM. The proposed ML framework is developed within Anaconda platform using Jupyter notebook with python environment and using Scikit-learn (open source machine learning library). 
+
+2. The model tuning parameters or hyperparameters utilized in the SVM-classifier based ML model are as follows: train_size=0.80/0.85, test_size=0.20/0.15, random_state=100, kernel='rbf', gamma='scale'/'auto'/0.1, and for K-fold cross validation ‘n_splits=K’ (where, K is 5 to 10 respectively). 
+
+
+
